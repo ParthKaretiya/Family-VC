@@ -24,7 +24,7 @@ export interface SavedSession {
 
 const SESSION_KEY = 'family_vc_session_v1';
 
-export const DEFAULT_SERVER_URL = 'http://192.168.1.100:3000';
+export const DEFAULT_SERVER_URL = 'https://family-vc.onrender.com';
 
 export async function loadSession(): Promise<SavedSession | null> {
   try {
