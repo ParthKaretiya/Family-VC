@@ -1,0 +1,6 @@
+node_modules/
+.env
+push-tokens.json
+.expo/
+dist/
+*.apk
